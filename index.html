@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cyberattack on Power Grid</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            padding: 40px;
+            font-size: 32px;
+            font-weight: bold;
+            color: #38bdf8;
+            animation: fadein 2s;
+        }
+
+        .section {
+            padding: 40px;
+            animation: fadein 2s;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            width: 220px;
+            border-radius: 10px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            background: #334155;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            background: #22c55e;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #16a34a;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @keyframes fadein {
+            from {
+                opacity: 0;
+                transform: translateY(20px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        .diagram {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 10px;
+            width: 60%;
+            margin: auto;
+        }
+
+        svg {
+            width: 100%;
+        }
+
+        .node {
+            fill: #38bdf8;
+        }
+
+        .line {
+            stroke: white;
+            stroke-width: 2;
+        }
+    </style>
+
+    <script>
+
+        function showImpact() {
+            document.getElementById("impact").classList.remove("hidden");
+        }
+
+        function showSolutions() {
+            document.getElementById("solutions").classList.remove("hidden");
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+        Global & National Security
+        <br>
+        Cyberattack on Power Grid
+    </header>
+
+    <div class="section">
+
+        <h2>Power Grid Infrastructure Diagram</h2>
+
+        <div class="diagram">
+
+            <svg viewBox="0 0 500 200">
+
+                <circle cx="80" cy="100" r="20" class="node" />
+                <text x="60" y="140">Power Plant</text>
+
+                <circle cx="240" cy="50" r="20" class="node" />
+                <text x="200" y="30">Control Center</text>
+
+                <circle cx="400" cy="100" r="20" class="node" />
+                <text x="380" y="140">City Grid</text>
+
+                <line x1="100" y1="100" x2="220" y2="50" class="line" />
+                <line x1="260" y1="50" x2="380" y2="100" class="line" />
+
+            </svg>
+
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>What Happens During a Cyberattack?</h2>
+
+        <button onclick="showImpact()">Show Impact</button>
+
+        <div id="impact" class="hidden">
+
+            <div class="cards">
+
+                <div class="card">Nationwide Power Outage</div>
+
+                <div class="card">Hospitals Lose Electricity</div>
+
+                <div class="card">Communication Failure</div>
+
+                <div class="card">Economic Damage</div>
+
+            </div>
+
+            <br>
+
+            <button onclick="showSolutions()">Show Resilience Strategies</button>
+
+        </div>
+
+    </div>
+
+    <div class="section hidden" id="solutions">
+
+        <h2>Resilience Strategies</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                Strong Cybersecurity Monitoring
+            </div>
+
+            <div class="card">
+                AI Intrusion Detection
+            </div>
+
+            <div class="card">
+                Backup Power Systems
+            </div>
+
+            <div class="card">
+                Regular Security Audits
+            </div>
+
+            <div class="card">
+                International Cyber Cooperation
+            </div>
+
+            <div class="card">
+                Employee Security Training
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>Conclusion</h2>
+
+        <p>
+            Protecting critical infrastructure like power grids is essential
+            for national security. Governments must implement strong
+            cybersecurity frameworks and resilient systems to prevent
+            large-scale disruptions.
+        </p>
+
+    </div>
+
+</body>
+
+</html>
